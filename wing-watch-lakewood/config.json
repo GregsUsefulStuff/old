@@ -1,0 +1,22 @@
+{
+  "site": {
+    "name": "Lakewood",
+    "tagline": "who's new in the Northwoods?",
+    "lat": 45.3008,
+    "lng": -88.5233,
+    "radius_miles": 20,
+    "theme": {"sky": "#a9d6e5", "accent": "#3f7d58", "birds": ["#3b6fb6", "#d4572a", "#c58a00", "#7b4fc4"]}
+  },
+  "window_days": 14,
+  "baseline_years": 8,
+  "rare_threshold": 2,
+  "offseason_min_baseline": 5,
+  "baseline_refresh_days": 7,
+  "groups": [
+    {"id": "birds", "label": "Birds", "emoji": "🐦", "ebird": true, "include": ["Aves"]},
+    {"id": "mammals", "label": "Mammals", "emoji": "🦌", "include": ["Mammalia"]},
+    {"id": "herps", "label": "Reptiles & amphibians", "emoji": "🐸", "include": ["Reptilia", "Amphibia"]},
+    {"id": "fish", "label": "Fish", "emoji": "🐟", "include": ["Actinopterygii"]},
+    {"id": "bugs", "label": "Insects & spiders", "emoji": "🦋", "include": ["Insecta", "Arachnida"]}
+  ]
+}
